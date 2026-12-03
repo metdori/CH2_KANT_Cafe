@@ -21,10 +21,10 @@ if (age <= 19) {
   baseFee = 40000;
 } else if (age <= 64) {
   ageGroup = "성인";
-  baseFee = "60000";
+  baseFee = 60000;
 } else {
   ageGroup = "경로";
-  baseFee = "30000";
+  baseFee = 30000;
 }
 
 console.log(`구분: ${ageGroup} / 기본 요금: ${baseFee}원`);
@@ -55,6 +55,7 @@ const mem = isMember === true ? (baseFee = baseFee * 0.9) : baseFee;
 const fee0 = isMember && hasCoupon === true ? (baseFee -= 5000) : baseFee;
 
 console.log(`${course} ${d}반 - ${m} -> 월 수강료 ${baseFee}원`);
+// console.log(`${course} ${d}반 - ${isMember ? "회원" : "비회원"} -> 월 수강료 ${baseFee}원`);
 
 let fee = 0;
 
