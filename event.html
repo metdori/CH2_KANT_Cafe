@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>이벤트 실습</title>
+    <script src="event.js" defer></script>
+    <!-- defer = 원래는 html 실행하다가
+    js 만나면 바로 js 파일 실행하지만 defer 있으면 html 먼저 다 읽고 js 실행-->
+  </head>
+  <body>
+    <!-- <span> = 줄바꿈이 없는 <div> -->
+    <button id="like" type="button">좋아요</button><span id="count">0</span>
+    <p>
+      <!-- <textarea> = 여러 줄 입력칸, <input> = 1줄 / rows = 입력칸의 높이를 3줄 높이로 -->
+      <textarea id="memo" maxlength="50" , rows="3"></textarea
+      ><span id="len">0/50</span>
+    </p>
+    <!-- <form> 입력값을 묶어서 제출하는 상자 -->
+    <form id="signup">
+      <!-- required = 필수값, placeholder = 흐릿한 안내 문구 -->
+      <input name="nickname" required placeholder="닉네임" />
+      <!-- submit = form 제출, button = 아무것도 안 함, reset = form 안의 입력값을 삭제 -->
+      <button type="submit">가입</button>
+    </form>
+    <!-- 아래 비워있는 문단을 msg 란 id 값으로 지정 -->
+    <p id="msg"></p>
+  </body>
+</html>

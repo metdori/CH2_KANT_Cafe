@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM 실습</title>
+    <script src="dom.js" defer></script>
+    <!-- defer = src 실행을 미루고 html 다 읽은 후 src 실행 -->
+    <style>
+      .active {
+        /* class 값이 active 인 요소에 해당 스타일을 적용 (# = id, . = class) */
+        color: blueviolet;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="title">DOM 연습</h1>
+    <ul class="menu">
+      <li class="item">홈</li>
+      <li class="item">소개</li>
+      <li class="item">연락처</li>
+    </ul>
+    <div id="box"></div>
+  </body>
+</html>
