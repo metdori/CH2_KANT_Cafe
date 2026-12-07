@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "HTML 창 없이 실행",
+      "file": "${file}",
+      "runtimeArgs": ["--headless=new"]
+    }
+  ]
+}
